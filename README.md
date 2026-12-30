@@ -27,6 +27,8 @@ flowchart TD
 
 - For the lieux table, one row per accident was kept. For each accident, the row corresponding to the row of the higher category was chosen; in case of a tie in category, the one with the highest speed limit was chosen; in case of a tie in both category and speed limit, the road coming earlier in alphabetical order was chosen.
 
+- For the analyses, only observations referring to motorcycles and scooters with over 50cc were retained, all other observations were dropped.
+
 - When fitting the model, mean imputation was used for missing values in numerical regressors. Missing values in categorical regressors were not imputed, and observations with missingness in those regressors were skipped.
 
 ## Results 
