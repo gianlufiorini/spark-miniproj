@@ -1,7 +1,7 @@
 # Spark Mini-Project
 **Author**: Gianluca Fiorini
 
-**Question**: B - *Which roads and manoeuvres are the most dangerous for motorcyclists?*
+**Question**: B - *Which roads and maneuvers are the most dangerous for motorcyclists?*
 
 ## Installing And Running The Project
 Python version and dependencies are managed with uv. Simply run "uv sync" in your terminal to set up the environment.
